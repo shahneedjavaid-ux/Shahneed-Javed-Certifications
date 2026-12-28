@@ -717,7 +717,7 @@
         async function save(change) { try { $('msg').textContent = 'Saving...'; const f = await gh('certificates.json'); const n = change(f ? JSON.parse(dec(f.content)) : BASE); await gh('certificates.json', { message: 'Update certificates', content: enc(JSON.stringify(n, null, 1)), sha: f?.sha }); data = n; render(); $('msg').textContent = 'Ho gaya. Website 1 se 5 minute mein update hogi.'; return true } catch (e) { $('msg').textContent = e.message; return false } }
         $('add').onclick = async () => {
             const c = { org: $('org').value.trim(), title: $('title').value.trim(), date: $('date').value.trim(), link: $('link').value.trim(), image: '' };
-            if (!$('tok').value || !c.org || !c.title) return $('msg').textContent = 'Token, heading aur certificate ka naam zaroori hain.';
+            if (!$('tok').value || !c.org || !c.title) return $('msg').textContent = 'Complete all fields.';
             $('add').disabled = true; try {
                 const file = $('file').files[0]; if (file) { $('msg').textContent = 'Photo upload ho rahi hai...'; const b = await createImageBitmap(file), k = Math.min(1, 1100 / Math.max(b.width, b.height)), cv = el('canvas'); cv.width = b.width * k; cv.height = b.height * k; cv.getContext('2d').drawImage(b, 0, 0, cv.width, cv.height); c.image = 'cert-' + Date.now() + '.jpg'; await gh(c.image, { message: 'Add certificate photo', content: cv.toDataURL('image/jpeg', .82).split(',')[1] }) }
                 if (await save(x => [...x, c])) ['org', 'title', 'date', 'link', 'file'].forEach(i => $(i).value = '')
