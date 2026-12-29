@@ -14,7 +14,7 @@ My professional learning and certifications include courses and credentials from
 
 **CS50's final project in Cybersecurity**
 
-Certificatied by Harvard University in CyberSecurity CS50
+Certificatied by Harvard University in CyberSecurity program
 
 ## Cisco
 
