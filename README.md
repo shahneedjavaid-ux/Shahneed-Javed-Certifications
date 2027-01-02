@@ -1,147 +1,151 @@
 # Shahneed Javed
 
-**Cybersecurity Analyst | Ethical Hacker (CEH) | Web Developer**
+### Cybersecurity Analyst | Ethical Hacker (CEH) | Web Developer
 
-Cybersecurity | Ethical Hacking | Network Security | Cloud Security | Vulnerability Assessment | Threat Intelligence | Security Operations
+**Cybersecurity · Ethical Hacking · Network Security · Cloud Security · Vulnerability Assessment**
 
-## My Certifications
+[Personal Website](https://shahneedjaved.online) · [GitHub](https://github.com/shahneedjavaid-ux) · [LinkedIn](https://www.linkedin.com/in/shahneed-javed-b21a7a426/) · [Credly](https://www.credly.com/users/shahneed-javed/badges/credly)
 
-My professional learning and certifications include courses and credentials from Harvard University CS50, Cisco Networking Academy, IBM SkillsBuild, Fortinet, OPSWAT Academy, Simplilearn SkillUp and Peshawar Pentesters.
+---
 
-**[Explore My Complete Certifications Portfolio](https://shahneedjavaid-ux.github.io/Shahneed-Javed-Certifications/)**
+## 01. Professional Overview
 
-## Harvard University CS50
+I am Shahneed Javed, a cybersecurity enthusiast and web developer focused on cybersecurity, ethical hacking, network security, and defensive security.
 
-**CS50's final project in Cybersecurity**
+My technical learning covers vulnerability management, cloud security, threat intelligence, security operations, incident response, digital forensics, and governance, risk, and compliance.
 
-Certificatied by Harvard University in CyberSecurity program
+Alongside cybersecurity, I explore modern web development technologies, including React.js, TypeScript, and JavaScript.
 
-## Cisco
+---
 
-**Ethical Hacker**
+## 02. Certifications & Credentials
 
-## IBM SkillsBuild
+<details>
+<summary><strong>Certification Portfolio — 20 Certificates from 7 Organizations</strong></summary>
 
-**Cybersecurity Fundamentals**
+My professional learning and credentials include the following organizations:
 
-**Vulnerability Management**
+| Organization | Certificates |
+|:---|:---:|
+| Harvard University — CS50 | 1 |
+| Cisco Networking Academy | 1 |
+| IBM SkillsBuild | 7 |
+| Fortinet | 3 |
+| OPSWAT Academy | 2 |
+| Simplilearn SkillUp | 5 |
+| Peshawar Pentesters | 1 |
+| **Total** | **20** |
 
-**Governance, Risk, Compliance, and Data Privacy**
+### Harvard University — CS50
 
-**Cloud Security**
+- CS50's Final Project in Cybersecurity
+- Certificate from Harvard University for the CS50 Cybersecurity program.
 
-**Security Operations and Management**
+### Cisco Networking Academy
 
-**Incident Response and Systems Forensics**
+- Ethical Hacker
 
-**System and Network Security**
+### IBM SkillsBuild
 
-## Fortinet
+1. Cybersecurity Fundamentals
+2. Vulnerability Management
+3. Governance, Risk, Compliance, and Data Privacy
+4. Cloud Security
+5. Security Operations and Management
+6. Incident Response and Systems Forensics
+7. System and Network Security
 
-**NSE 1: Information Security Awareness**
+### Fortinet
 
-**NSE 2: The Evolution of Cybersecurity**
+1. NSE 1: Information Security Awareness
+2. NSE 2: The Evolution of Cybersecurity
+3. NSE 3: Introduction to the Threat Landscape
 
-**NSE 3: Introduction to the Threat Landscape**
+### OPSWAT Academy
 
-## OPSWAT Academy
+1. Introduction to Critical Infrastructure Protection
+2. Cybersecurity Fundamentals Associate
 
-**Introduction to Critical Infrastructure Protection**
+**Validity:** Both certificates are valid until 21 November 2027.
 
-**Cybersecurity Fundamentals Associate**
+### Simplilearn SkillUp
 
-Both certificates are valid until 21 November 2027.
+| Course | Certificate Code |
+|:---|:---|
+| Introduction to Cybercrime | `11060568` |
+| Innovating with Google Cloud AI | `11060576` |
+| SkillQuest: Generative AI Literacy | `29467270` |
+| ChatGPT for Cybersecurity | `11064076` |
+| Growth Hacking Course | `11064110` |
 
-## Simplilearn SkillUp
+### Peshawar Pentesters
 
-**Introduction to Cybercrime**
+- HackTheWeb CTF 2026 — Participation Certificate
+- Certificate ID: `HTW26-J7VE-XS2U`
 
-Certificate Code: 11060568
+</details>
 
-**Innovating with Google Cloud AI**
+### View the Complete Certification Portfolio
 
-Certificate Code: 11060576
+**[Explore All 20 Certificates & Credential Details →](https://shahneedjavaid-ux.github.io/Shahneed-Javed-Certifications/github-portfolio.html)**
 
-**SkillQuest: Generative AI Literacy**
+---
 
-Certificate Code: 29467270
+## 03. Technical Skills & Expertise
 
-**ChatGPT for Cybersecurity**
+| Cybersecurity | Web Development |
+|:---|:---|
+| Ethical Hacking | HTML5 |
+| Network Security | CSS3 |
+| Vulnerability Assessment | JavaScript |
+| Vulnerability Management | React.js |
+| Threat Intelligence | TypeScript |
+| Security Operations | REST APIs |
+| Incident Response | Responsive Web Design |
+| Digital Forensics |  |
+| Cloud Security |  |
+| Governance, Risk & Compliance |  |
 
-Certificate Code: 11064076
+**Additional Interests:** Artificial Intelligence · Generative AI · Cloud Technologies
 
-**Growth Hacking Course**
+---
 
-Certificate Code: 11064110
+## 04. Practical Learning & Activities
 
-## Peshawar Pentesters
+**HackTheWeb CTF 2026**
 
-**HackTheWeb CTF 2026: Participation Certificate**
+Participated in the web security challenge organized by Peshawar Pentesters.
 
-Certificate ID: HTW26-J7VE-XS2U
+**Focus Areas**
 
-## About Me
+- Web security and ethical hacking
+- Network security and vulnerability assessment
+- Defensive security and incident response
+- Continuous learning through cybersecurity programs and practical challenges
 
-I am Shahneed Javed, a cybersecurity enthusiast and web developer building practical knowledge in ethical hacking, network security and defensive security.
+---
 
-My learning covers vulnerability management, cloud security, incident response, digital forensics, security operations, governance, risk and compliance.
+## 05. Professional & Online Presence
 
-I am also interested in web development and modern technologies, including React.js, TypeScript and JavaScript.
+| Platform | Link |
+|:---|:---|
+| Personal Website | [shahneedjaved.online](https://shahneedjaved.online) |
+| Certifications Portfolio | [View Portfolio](https://shahneedjavaid-ux.github.io/Shahneed-Javed-Certifications/github-portfolio.html) |
+| GitHub | [GitHub Profile](https://github.com/shahneedjavaid-ux) |
+| LinkedIn | [LinkedIn Profile](https://www.linkedin.com/in/shahneed-javed-b21a7a426/) |
+| Credly | [Credly Badges](https://www.credly.com/users/shahneed-javed/badges/credly) |
 
-I participated in the HackTheWeb CTF 2026 web security challenge, organized by Peshawar Pentesters.
+---
 
-## Professional Profiles
+## 06. Professional Objective
 
-**Personal Website**
+To continuously strengthen my cybersecurity and software development skills through practical learning, technical exploration, and professional development, while contributing to a safer and more secure digital environment.
 
-https://shahneedjaved.online
+---
 
-**Certifications Portfolio**
-
-https://shahneedjavaid-ux.github.io/Shahneed-Javed-Certifications/
-
-**GitHub**
-
-https://github.com/shahneedjavaid-ux
-
-**LinkedIn**
-
-https://www.linkedin.com/in/shahneed-javed-b21a7a426/
-
-**Credly**
-
-https://www.credly.com/users/shahneed-javed/badges/credly
-
-## Skills and Areas of Interest
-
-Cybersecurity
-
-Ethical Hacking
-
-Network Security
-
-Cloud Security
-
-Vulnerability Assessment
-
-Threat Intelligence
-
-Security Operations
-
-Incident Response
-
-Digital Forensics
-
-Web Development
-
-React.js
-
-TypeScript
-
-JavaScript
-
-Artificial Intelligence
-
-**20 Certificates | 7 Organizations**
-
-© Shahneed Javed. All rights reserved.
+<p align="center">
+  <strong>SHAHNEED JAVED</strong><br>
+  Cybersecurity Analyst · Ethical Hacker · Web Developer<br><br>
+  <strong>20 Certificates | 7 Organizations</strong><br><br>
+  © Shahneed Javed. All Rights Reserved.
+</p>
